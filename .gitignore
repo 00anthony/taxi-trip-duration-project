@@ -1,0 +1,12 @@
+# Data files are too big for GitHub; everyone downloads their own copy
+data/*
+!data/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
